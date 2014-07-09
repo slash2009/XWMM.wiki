@@ -1,1 +1,1 @@
-test
+                                            XWMM XBMC Web Media Manager © 2011 - 2014
