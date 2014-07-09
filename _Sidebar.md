@@ -1,0 +1,1 @@
+[FAQ] (https://github.com/slash2009/XWMM/wiki/F.A.Q.---Frequently-asked-questions)
