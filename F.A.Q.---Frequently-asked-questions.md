@@ -26,7 +26,7 @@ What to do if XWMM isn't working, before reporting an issue try the following fi
 * Reinstall the [latest version of XWMM](https://github.com/slash2009/XWMM/releases).
 * If that doesn't work [open your browsers javascript console](http://webmasters.stackexchange.com/questions/8525/how-to-open-the-javascript-console-in-different-browsers) and report any error messages displayed.
 
-All issues should be reported on the [forum thread](http://forum.xbmc.org/showthread.php?tid=188839) and/or the [issue tracker](https://github.com/slash2009/XWMM/issues) including the following information:
+All issues should be reported on the [issue tracker](https://github.com/slash2009/XWMM/issues) including the following information:
 * XBMC Version (including Operating System).
 * XWMM Version.
 * Browser Version (including Operating System).
@@ -34,6 +34,14 @@ All issues should be reported on the [forum thread](http://forum.xbmc.org/showth
 * A description of the error.
 * Any error messages displayed in the [browsers javascript console](http://webmasters.stackexchange.com/questions/8525/how-to-open-the-javascript-console-in-different-browsers).
 
+***
+##### I would like to discuss XWMM related information, what do I do?
+We offer you currently where you can go and chat with other users and ourselves.
+
+* [XWMM forum thread](http://forum.xbmc.org/showthread.php?tid=188839)
+* [##xwmm](http://webchat.freenode.net/?channels=##xwmm) on freenode
+
+Note: The ##xwmm is a new channel as such not many users frequent it at the moment. We encourage you to register your nickname and identify to services when visiting freenode channels.
 
 
 
