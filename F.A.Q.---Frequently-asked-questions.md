@@ -1,6 +1,6 @@
-How do I install XWMM into XBMC?
+##### How do I install XWMM into XBMC?
 
-### Installation Instructions
+**Installation Instructions**
 
 - Install XWMM:
   - Download the current release under [XWMM Releases](https://github.com/slash2009/XWMM/releases)
@@ -15,5 +15,25 @@ How do I install XWMM into XBMC?
 - Access XWMM:
   - If you made XWMM the default web interface open your browser to http://*xbmc_ip*:*port*/
   - Otherwise open your browser to http://*xbmc_ip*:*port*/addons/webinterface.XWMM/
+
+***
+
+##### XWMM is not working or I found a bug, what do I do?
+
+What to do if XWMM isn't working, before reporting an issue try the following first:
+* [Clear your browsers internet cache](http://www.refreshyourcache.com/).
+* Uninstall XWMM ensuring it's completely removed from the addon folder.
+* Reinstall the [latest version of XWMM](https://github.com/slash2009/XWMM/releases).
+* If that doesn't work [open your browsers javascript console](http://webmasters.stackexchange.com/questions/8525/how-to-open-the-javascript-console-in-different-browsers) and report any error messages displayed.
+
+All issues should be reported on the [forum thread](http://forum.xbmc.org/showthread.php?tid=188839) and/or the [issue tracker](https://github.com/slash2009/XWMM/issues) including the following information:
+* XBMC Version (including Operating System).
+* XWMM Version.
+* Browser Version (including Operating System).
+* Which page the error is occurring on.
+* A description of the error.
+* Any error messages displayed in the [browsers javascript console](http://webmasters.stackexchange.com/questions/8525/how-to-open-the-javascript-console-in-different-browsers).
+
+
 
 
