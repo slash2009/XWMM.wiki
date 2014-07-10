@@ -1,5 +1,5 @@
 ### Introductions:
-XWMM relies on XBMC json api to preform some of the magic required for its operations, When there is a api call missing that affects these operations we must wait for both the developers and the api to catch up below list is a result of somewhat this circumstance.
+XWMM relies on XBMC json api to preform some of the magic required for its operations, When there is a api call missing that affects these operations we must wait for both the developers and the api to catch up below list is a result of this circumstances.
 
 A more or less current list of working features as Below.
 - [x] Manage Movies, TV Show and Music databases
