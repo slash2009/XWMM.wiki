@@ -1,4 +1,4 @@
-##### How do I install XWMM into XBMC?
+##### How do I install XWMM into Kodi?
 
 **Installation Instructions**
 
@@ -9,7 +9,7 @@
 
 - Enable web interface:
   - For Gotham go to System > Services > Webserver > Services
-  - Enable **Allow control XBMC via HTTP**
+  - Enable **Allow control Kodi via HTTP**
   - Set **Web Interface** to XWMM *(optional)*
 
 - Access XWMM:
@@ -27,7 +27,7 @@ What to do if XWMM isn't working, before reporting an issue try the following fi
 * If that doesn't work [open your browsers javascript console](http://webmasters.stackexchange.com/questions/8525/how-to-open-the-javascript-console-in-different-browsers) and report any error messages displayed.
 
 All issues should be reported on the [issue tracker](https://github.com/slash2009/XWMM/issues) including the following information:
-* XBMC Version (including Operating System).
+* Kodi Version (including Operating System).
 * XWMM Version.
 * Browser Version (including Operating System).
 * Which page the error is occurring on.
