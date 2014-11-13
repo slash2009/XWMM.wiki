@@ -1,4 +1,4 @@
-XWMM uses Kodi json api
+WiMM uses Kodi json api
 
 #### JSON-RPC API
 * [Change Log](http://forum.xbmc.org/showthread.php?tid=98551#pid1358657)
@@ -6,10 +6,10 @@ XWMM uses Kodi json api
 
 | Release Name    | API Version | Wiki Documentation | Source Code |
 |-----------------|:-----------:|:------------------:|:-----------:|
-| Gotham 13.x | [v6.14.3](https://github.com/xbmc/xbmc/blob/Gotham/xbmc/interfaces/json-rpc/ServiceDescription.h#L25) | [Kodi wiki](http://wiki.xbmc.org/index.php?title=JSON-RPC_API/v6) | [source](https://github.com/xbmc/xbmc/blob/Gotham/xbmc/interfaces/json-rpc/) |
-| Master (Helix 14.x)          | [v6.16.0](https://github.com/xbmc/xbmc/blob/master/xbmc/interfaces/json-rpc/schema/version.txt) | [Kodi wiki](http://wiki.xbmc.org/index.php?title=JSON-RPC_API/v6) | [source](https://github.com/xbmc/xbmc/blob/master/xbmc/interfaces/json-rpc/) |
+| Gotham 13.x | [v6.14.3](https://github.com/xbmc/xbmc/blob/Gotham/xbmc/interfaces/json-rpc/ServiceDescription.h#L25) | [XBMC wiki](http://kodi.wiki/view/JSON-RPC_API/v6) | [source](https://github.com/xbmc/xbmc/blob/Gotham/xbmc/interfaces/json-rpc/) |
+| Master (Helix 14.x)          | [v6.16.0](https://github.com/xbmc/xbmc/blob/master/xbmc/interfaces/json-rpc/schema/version.txt) | [Kodi wiki](http://kodi.wiki/view/JSON-RPC_API/v6) | [source](https://github.com/xbmc/xbmc/blob/master/xbmc/interfaces/json-rpc/) |
 
-#### Kodi Add-on - [Rules](http://wiki.xbmc.org/index.php?title=Add-on_Rules)
+#### Kodi Add-on - [Rules](http://kodi.wiki/view/Add-on_Rules)
 * Licensed under [GPL v2](http://www.gnu.org/licenses/gpl-howto.html) or similar.
 * Required files in addon:
  - addon.xml must contain correct and valid info / version
