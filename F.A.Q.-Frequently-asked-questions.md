@@ -4,7 +4,7 @@ From Version **4.1.10** when you install WIMM you also install a repository that
 **Installation Instructions**
 
 - Install WIMM:
-  - Download the current release under [WiMM Releases](https://github.com/slash2009/XWMM/releases)
+  - Download the current release under [WiMM Releases](http://kodi.neptune-one.net/isengard/)
   - Go to System > Add-ons
   - Select **[Install from a zip file](http://kodi.wiki/view/HOW-TO:Install_an_Add-on_from_a_zip_file "HOW-TO:Install an Add-on from a zip file")**
 
